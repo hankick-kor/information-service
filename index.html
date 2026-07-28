@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>안내서비스 목록</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>안내서비스 목록</h1>
+    </header>
+
+    <div class="controls">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="서비스명으로 검색">
+      </div>
+
+      <div class="filter-box">
+        <label for="fieldFilter">안내분야</label>
+        <select id="fieldFilter">
+          <option value="all">전체</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="result-count">
+      현재 <strong id="resultCount">0</strong>건 표시
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>서비스명</th>
+            <th>안내분야</th>
+            <th>소관기관</th>
+            <th>온라인안내</th>
+            <th>콜센터</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <p class="empty-message" id="emptyMessage" hidden>검색 결과가 없습니다.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
